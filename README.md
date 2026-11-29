@@ -19,6 +19,7 @@ Fill the outline first, then expand into the shot list. Keep total runtime tight
 
 ```bash
 cd system-demo-storyboard
+mkdir -p demos
 cp templates/demo-outline.md demos/my-product-outline.md   # or edit in place
 cp templates/storyboard.md demos/my-product-storyboard.md
 ```
@@ -35,6 +36,7 @@ cp templates/storyboard.md demos/my-product-storyboard.md
 | `templates/demo-outline.md` | Blank planning outline |
 | `templates/storyboard.md` | Blank shot-list table |
 | `examples/sample-storyboard.md` | Fictional Acme Ops Calendar demo |
+| `demos/` | Working copies of filled-in templates (no client media) |
 
 ## What this is / is not
 
